@@ -5,9 +5,7 @@ tests
 scripts
 supabase/migrations/*_private_seed.sql
 .env*
-public/images/anggota/reyhan-muhammad-nabih.jpg
-public/images/pengurus/reyhan-muhammad-nabih.jpg
-public/images/pengurus/fachri-fadillah.jpg
-public/images/fitur/*.jpg
 
 supabase
+PANDUAN-ADMIN-DATABASE.md
+dist

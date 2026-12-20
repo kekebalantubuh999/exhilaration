@@ -1,3 +1,4 @@
+import { drawArt } from "../../app/drawArt";
 import { Widget } from "../posts";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -27,7 +28,7 @@ export function Summary() {
         </>
       ) : (
         <>
-          <img className="cash-art" src="/images/fitur/uang.webp" alt="" />
+          <img className="cash-art" src="/images/fitur/uang.jpg" onLoad={drawArt} alt="" />
           <h3>Ringkasan kas hanya untuk anggota</h3>
           <p>
             {me

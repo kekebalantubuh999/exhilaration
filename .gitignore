@@ -6,7 +6,6 @@ dist/
 assets/
 prd-*.md
 supabase/migrations/*_private_seed.sql
-public/images/fitur/*.jpg
 *.log
 
 PANDUAN-ADMIN-DATABASE.md

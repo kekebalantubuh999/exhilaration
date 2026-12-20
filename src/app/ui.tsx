@@ -1,3 +1,4 @@
+import { drawArt } from "./drawArt";
 import {
   createContext,
   useContext,
@@ -33,7 +34,8 @@ export function FeatureArt({
   return (
     <img
       className={"feature-art" + (name === "anggota" ? " feature-people" : "")}
-      src={"/images/fitur/" + name + ".webp"}
+      src={"/images/fitur/" + name + ".jpg"}
+      onLoad={drawArt}
       width="64"
       height="64"
       loading="lazy"

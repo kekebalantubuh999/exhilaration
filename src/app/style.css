@@ -929,8 +929,6 @@ html {
 .feature-art {
   object-fit: contain;
   flex: none;
-  border-radius: 20%;
-  background: white;
 }
 .feature-title {
   gap: 16px;
@@ -1048,15 +1046,6 @@ html {
 .calendar-day.off.today {
   box-shadow: inset 0 0 0 2px #ffffff;
 }
-.feature-art,
-.cash-art {
-  background: transparent;
-}
-.dark .feature-art,
-.dark .cash-art {
-  background: #f3e3d0;
-  padding: 5px;
-}
 .cash-art {
   float: right;
   width: 32%;
@@ -1064,7 +1053,6 @@ html {
   aspect-ratio: 1;
   object-fit: contain;
   margin: -12px -5px 0 10px;
-  border-radius: 25%;
 }
 .dark .summary .cash-art {
   width: 32%;
@@ -1078,17 +1066,5 @@ html {
 @media (max-width: 767px) {
   .cash-art {
     width: 28%;
-  }
-}
-@media (prefers-reduced-transparency: reduce) {
-}
-.dark .cash-art {
-  background: #144272;
-  padding: 5px;
-}
-@media (prefers-reduced-transparency: reduce) {
-  .dark .feature-art,
-  .dark .cash-art {
-    background: #f3e3d0;
   }
 }
