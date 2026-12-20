@@ -1,0 +1,99 @@
+{
+  "profile": {
+    "class_name": "Exhilaration X PPLG 3",
+    "school_name": "SMK MARHAS MARGAHAYU",
+    "homeroom_teacher": "Ika Kartika S. SI",
+    "student_count": 36,
+    "academic_year": "2026/2027",
+    "instagram_class": "https://www.instagram.com/x3.exhilaration._/",
+    "instagram_school": "https://www.instagram.com/marhasupdate/",
+    "instagram_teacher": "https://www.instagram.com/kakartiikaa_/",
+    "hero_image_url": "/images/kelas/hero.jpg"
+  },
+  "staff": [
+    {
+      "order_index": 1,
+      "display_name": "Ika Kartika S. SI",
+      "title_label": "Wali Kelas",
+      "slug": "ika-kartika",
+      "photo_url": "/images/wali-kelas/ika-kartika.jpg"
+    },
+    {
+      "order_index": 2,
+      "display_name": "Reyhan Muhammad Nabih",
+      "title_label": "Ketua Murid",
+      "slug": "reyhan-muhammad-nabih",
+      "photo_url": "/images/pengurus/reyhan-muhammad-nabih.jpg"
+    },
+    {
+      "order_index": 3,
+      "display_name": "Kareyfan Ilham",
+      "title_label": "Wakil Ketua Murid",
+      "slug": "kareyfan-ilham",
+      "photo_url": "/images/pengurus/kareyfan-ilham.jpg"
+    },
+    {
+      "order_index": 4,
+      "display_name": "Rahma Azkya",
+      "title_label": "Absensi",
+      "slug": "rahma-azkya",
+      "photo_url": "/images/pengurus/rahma-azkya.jpg"
+    },
+    {
+      "order_index": 5,
+      "display_name": "Felicya Eka Putri",
+      "title_label": "Sekretaris",
+      "slug": "felicya-eka-putri",
+      "photo_url": "/images/pengurus/felicya-eka-putri.jpg"
+    },
+    {
+      "order_index": 6,
+      "display_name": "Akbar Wildan Maulana",
+      "title_label": "Keagamaan",
+      "slug": "akbar-wildan-maulana",
+      "photo_url": "/images/pengurus/akbar-wildan-maulana.jpg"
+    },
+    {
+      "order_index": 7,
+      "display_name": "Kaka Pringga Raditya",
+      "title_label": "Kebersihan",
+      "slug": "kaka-pringga-raditya",
+      "photo_url": "/images/pengurus/kaka-pringga-raditya.jpg"
+    },
+    {
+      "order_index": 8,
+      "display_name": "Zaskia Nur Padillah",
+      "title_label": "Kebersihan",
+      "slug": "zaskia-nur-padillah",
+      "photo_url": "/images/pengurus/zaskia-nur-padillah.jpg"
+    },
+    {
+      "order_index": 9,
+      "display_name": "Fachri Fadillah",
+      "title_label": "Peralatan",
+      "slug": "fachri-fadillah",
+      "photo_url": "/images/pengurus/fachri-fadillah.jpg"
+    },
+    {
+      "order_index": 10,
+      "display_name": "Fairus Nazir Muharrom",
+      "title_label": "Peralatan",
+      "slug": "fairus-nazir-muharrom",
+      "photo_url": "/images/pengurus/fairus-nazir-muharrom.jpg"
+    },
+    {
+      "order_index": 11,
+      "display_name": "Niswah Nafisah Almaziyyah",
+      "title_label": "Bendahara",
+      "slug": "niswah-nafisah-almaziyyah",
+      "photo_url": "/images/pengurus/niswah-nafisah-almaziyyah.jpg"
+    },
+    {
+      "order_index": 12,
+      "display_name": "Nazwa Oktaviani",
+      "title_label": "Bendahara",
+      "slug": "nazwa-oktaviani",
+      "photo_url": "/images/pengurus/nazwa-oktaviani.jpg"
+    }
+  ]
+}
