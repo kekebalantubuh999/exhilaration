@@ -10,3 +10,4 @@ public/images/fitur/*.jpg
 *.log
 
 PANDUAN-ADMIN-DATABASE.md
+.vercel
